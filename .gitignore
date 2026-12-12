@@ -1,0 +1,27 @@
+# CMake builds
+/build*/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+/compile_commands.json
+/mbff
+*.o
+*.obj
+*.exe
+
+# Solver outputs and local test data
+*.out
+*.log
+*.tmp
+/testcases/
+/official_evaluator
+__pycache__/
+*.py[cod]
+
+# Local editor settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

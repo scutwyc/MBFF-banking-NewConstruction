@@ -1,0 +1,119 @@
+{
+  "version": "new-construction",
+  "rounds": 1,
+  "seconds": 80.613898369,
+  "records": [
+    {
+      "case": "testcase1_0812",
+      "seconds": 7.206320232000001,
+      "official": 738932515.088628,
+      "sha256": "746ae5d6d8ee7dc09898e6cab54d17b12242686460676138f15025daa7aba200",
+      "trace": [
+        "shared initialization: parse and initial timing prepared once",
+        "joint banks 2620 trials 289440 accepted 1373 pruned_models 3 skipped_trials 40272 type 1263 order 323",
+        "bit construction: 19879 bidders, 0 original banks split before refinement",
+        "joint banks 1654 trials 172592 accepted 818 pruned_models 3 skipped_trials 23904 type 742 order 199",
+        "joint banks 2262 trials 253616 accepted 1108 pruned_models 3 skipped_trials 35328 type 1039 order 208",
+        "crossover components 493 accepted 27",
+        "stage wire-median 0.014995424 tns 193100.511198",
+        "crossover components 995 accepted 17"
+      ]
+    },
+    {
+      "case": "testcase2_0812",
+      "seconds": 12.474743114999999,
+      "official": 739947.644509971,
+      "sha256": "e27c4d7abbebf1a833685fc32c65f729a0afba4854e4f8d0b8e085130e3396ed",
+      "trace": [
+        "shared initialization: parse and initial timing prepared once",
+        "joint banks 4196 trials 141222 accepted 697 pruned_models 1 skipped_trials 66312 type 535 order 229",
+        "bit construction: 21164 bidders, 0 original banks split before refinement",
+        "joint banks 4193 trials 134358 accepted 746 pruned_models 1 skipped_trials 62400 type 584 order 245",
+        "joint banks 4192 trials 139476 accepted 721 pruned_models 1 skipped_trials 65328 type 537 order 243",
+        "crossover components 2038 accepted 262",
+        "stage wire-median 0.031450533 tns 4222.429496",
+        "crossover components 2157 accepted 176"
+      ]
+    },
+    {
+      "case": "testcase3",
+      "seconds": 14.516881781000002,
+      "official": 727215606.297404,
+      "sha256": "b59b12de46b50209e211902652fa03a490762098bb35ef28c7c73ad6baa5a126",
+      "trace": [
+        "shared initialization: parse and initial timing prepared once",
+        "joint banks 2828 trials 451744 accepted 249 pruned_models 3 skipped_trials 64368 type 171 order 107",
+        "bit construction: 19879 bidders, 2061 original banks split before refinement",
+        "joint banks 770 trials 91760 accepted 76 pruned_models 3 skipped_trials 12840 type 52 order 31",
+        "joint banks 2618 trials 419664 accepted 278 pruned_models 3 skipped_trials 59808 type 198 order 112",
+        "crossover components 39 accepted 5",
+        "stage wire-median 0.016386883 tns 125429.690049",
+        "crossover components 98 accepted 1"
+      ]
+    },
+    {
+      "case": "hiddencase01",
+      "seconds": 6.552010320000008,
+      "official": 31996669.4131877,
+      "sha256": "e4b6a6fe851a605c63128c772d3a948abcebabe1c08a121d84642aaa776a32bf",
+      "trace": [
+        "shared initialization: parse and initial timing prepared once",
+        "joint banks 1244 trials 208992 accepted 129 pruned_models 3 skipped_trials 29856 type 39 order 97",
+        "bit construction: 19879 bidders, 0 original banks split before refinement",
+        "joint banks 415 trials 69720 accepted 30 pruned_models 3 skipped_trials 9960 type 17 order 19",
+        "joint banks 1245 trials 209160 accepted 106 pruned_models 3 skipped_trials 29880 type 44 order 71",
+        "crossover components 894 accepted 132",
+        "stage wire-median 0.014069036 tns 39770.728169",
+        "crossover components 1024 accepted 30"
+      ]
+    },
+    {
+      "case": "hiddencase02",
+      "seconds": 14.58818094499999,
+      "official": 10279156.9532791,
+      "sha256": "a65fd9abfec20a13e59ab2699f72c82404e849507c11b3da40d36b634e315ae4",
+      "trace": [
+        "shared initialization: parse and initial timing prepared once",
+        "joint banks 4948 trials 203778 accepted 702 pruned_models 1 skipped_trials 99480 type 428 order 322",
+        "bit construction: 21164 bidders, 0 original banks split before refinement",
+        "joint banks 4830 trials 190638 accepted 672 pruned_models 1 skipped_trials 92376 type 418 order 301",
+        "joint banks 4904 trials 200406 accepted 723 pruned_models 1 skipped_trials 97704 type 457 order 338",
+        "crossover components 356 accepted 29",
+        "stage wire-median 0.039918291 tns 271773.136443",
+        "crossover components 348 accepted 33"
+      ]
+    },
+    {
+      "case": "hiddencase03",
+      "seconds": 10.733083350000001,
+      "official": 55907251.0851625,
+      "sha256": "2d190d9e69df931445241bee7fc52b74c29c7a0de88b2a91ffbef876915e51a0",
+      "trace": [
+        "shared initialization: parse and initial timing prepared once",
+        "joint banks 4840 trials 186750 accepted 704 pruned_models 1 skipped_trials 90120 type 472 order 294",
+        "bit construction: 21164 bidders, 0 original banks split before refinement",
+        "joint banks 4622 trials 170280 accepted 755 pruned_models 1 skipped_trials 81456 type 531 order 289",
+        "joint banks 4776 trials 186576 accepted 700 pruned_models 1 skipped_trials 90240 type 482 order 276",
+        "crossover components 511 accepted 49",
+        "stage wire-median 0.03503949 tns 20788.18428",
+        "crossover components 577 accepted 51"
+      ]
+    },
+    {
+      "case": "hiddencase04",
+      "seconds": 14.542678625999997,
+      "official": 727281794.71841,
+      "sha256": "d1701b953d31a7647a87707b865259a6c4650720e0fb1c8385bb5a5a33a3820e",
+      "trace": [
+        "shared initialization: parse and initial timing prepared once",
+        "joint banks 2780 trials 443360 accepted 229 pruned_models 3 skipped_trials 63168 type 165 order 95",
+        "bit construction: 19879 bidders, 2061 original banks split before refinement",
+        "joint banks 775 trials 92280 accepted 77 pruned_models 3 skipped_trials 12912 type 52 order 32",
+        "joint banks 2593 trials 415944 accepted 265 pruned_models 3 skipped_trials 59280 type 186 order 113",
+        "crossover components 38 accepted 2",
+        "stage wire-median 0.016078355 tns 132086.167458",
+        "crossover components 110 accepted 1"
+      ]
+    }
+  ]
+}

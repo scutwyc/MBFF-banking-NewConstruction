@@ -1,0 +1,380 @@
+[
+  {
+    "round": 1,
+    "case": "testcase1_0812",
+    "version": "mbff-banking",
+    "seconds": 2.77310988,
+    "sha256": "ddbdb98d77386e760d27936dbeeb2ebca0a723b56e823b52402bb1cab3d904d2",
+    "official": 739368354.331631,
+    "score": 739368290
+  },
+  {
+    "round": 1,
+    "case": "testcase1_0812",
+    "version": "new-construction",
+    "seconds": 6.716373065,
+    "sha256": "746ae5d6d8ee7dc09898e6cab54d17b12242686460676138f15025daa7aba200",
+    "official": 738932515.088628,
+    "score": 738932534
+  },
+  {
+    "round": 1,
+    "case": "testcase2_0812",
+    "version": "new-construction",
+    "seconds": 11.739934019,
+    "sha256": "e27c4d7abbebf1a833685fc32c65f729a0afba4854e4f8d0b8e085130e3396ed",
+    "official": 739947.644509971,
+    "score": 739947
+  },
+  {
+    "round": 1,
+    "case": "testcase2_0812",
+    "version": "mbff-banking",
+    "seconds": 11.107490009,
+    "sha256": "ea99fbe72204c36973cd5778398452b37ece807266ddcb88d73b1958b9fcf0b8",
+    "official": 801657.328111917,
+    "score": 801657
+  },
+  {
+    "round": 1,
+    "case": "testcase3",
+    "version": "mbff-banking",
+    "seconds": 8.081704536,
+    "sha256": "59f171d0df5e320281e01d6c998899fa447d57831d0e9f9abd9ac7ee003294c1",
+    "official": 727552368.641421,
+    "score": 727552314
+  },
+  {
+    "round": 1,
+    "case": "testcase3",
+    "version": "new-construction",
+    "seconds": 13.881110559,
+    "sha256": "b59b12de46b50209e211902652fa03a490762098bb35ef28c7c73ad6baa5a126",
+    "official": 727215606.297404,
+    "score": 727215554
+  },
+  {
+    "round": 1,
+    "case": "hiddencase01",
+    "version": "new-construction",
+    "seconds": 6.370363666,
+    "sha256": "e4b6a6fe851a605c63128c772d3a948abcebabe1c08a121d84642aaa776a32bf",
+    "official": 31996669.4131877,
+    "score": 31996602
+  },
+  {
+    "round": 1,
+    "case": "hiddencase01",
+    "version": "mbff-banking",
+    "seconds": 1.571990642,
+    "sha256": "6492eaa263a0e6d34a8f7731a75221d2daf0d3ab909beda50d1824f83d7152cc",
+    "official": 32163077.0481934,
+    "score": 32163127
+  },
+  {
+    "round": 1,
+    "case": "hiddencase02",
+    "version": "mbff-banking",
+    "seconds": 11.414482366,
+    "sha256": "597e8a42e505238d3b59577be184c477bb672a6e50a28830906d57c27f11c78e",
+    "official": 11887015.9153776,
+    "score": 11887014
+  },
+  {
+    "round": 1,
+    "case": "hiddencase02",
+    "version": "new-construction",
+    "seconds": 13.515745436,
+    "sha256": "a65fd9abfec20a13e59ab2699f72c82404e849507c11b3da40d36b634e315ae4",
+    "official": 10279156.9532791,
+    "score": 10279154
+  },
+  {
+    "round": 1,
+    "case": "hiddencase03",
+    "version": "new-construction",
+    "seconds": 10.319850078,
+    "sha256": "2d190d9e69df931445241bee7fc52b74c29c7a0de88b2a91ffbef876915e51a0",
+    "official": 55907251.0851625,
+    "score": 55907250
+  },
+  {
+    "round": 1,
+    "case": "hiddencase03",
+    "version": "mbff-banking",
+    "seconds": 4.256186631,
+    "sha256": "0cd263af135b1085dbe34a6e81ff76ba7161e1192aa3e7edb08605a5093fb2bd",
+    "official": 56048237.3061005,
+    "score": 56048239
+  },
+  {
+    "round": 1,
+    "case": "hiddencase04",
+    "version": "mbff-banking",
+    "seconds": 7.988315635,
+    "sha256": "e6fe27707669486ef5a30cc8a575cce5b34a60ee1dbeb678d448d533223e9ec0",
+    "official": 727626569.11719,
+    "score": 727626524
+  },
+  {
+    "round": 1,
+    "case": "hiddencase04",
+    "version": "new-construction",
+    "seconds": 14.173589678,
+    "sha256": "d1701b953d31a7647a87707b865259a6c4650720e0fb1c8385bb5a5a33a3820e",
+    "official": 727281794.71841,
+    "score": 727281754
+  },
+  {
+    "round": 2,
+    "case": "testcase1_0812",
+    "version": "new-construction",
+    "seconds": 6.749277625,
+    "sha256": "746ae5d6d8ee7dc09898e6cab54d17b12242686460676138f15025daa7aba200",
+    "official": 738932515.088628,
+    "score": 738932534
+  },
+  {
+    "round": 2,
+    "case": "testcase1_0812",
+    "version": "mbff-banking",
+    "seconds": 2.77429848,
+    "sha256": "ddbdb98d77386e760d27936dbeeb2ebca0a723b56e823b52402bb1cab3d904d2",
+    "official": 739368354.331631,
+    "score": 739368290
+  },
+  {
+    "round": 2,
+    "case": "testcase2_0812",
+    "version": "mbff-banking",
+    "seconds": 11.296774162,
+    "sha256": "ea99fbe72204c36973cd5778398452b37ece807266ddcb88d73b1958b9fcf0b8",
+    "official": 801657.328111917,
+    "score": 801657
+  },
+  {
+    "round": 2,
+    "case": "testcase2_0812",
+    "version": "new-construction",
+    "seconds": 12.148637514,
+    "sha256": "e27c4d7abbebf1a833685fc32c65f729a0afba4854e4f8d0b8e085130e3396ed",
+    "official": 739947.644509971,
+    "score": 739947
+  },
+  {
+    "round": 2,
+    "case": "testcase3",
+    "version": "new-construction",
+    "seconds": 14.331068798,
+    "sha256": "b59b12de46b50209e211902652fa03a490762098bb35ef28c7c73ad6baa5a126",
+    "official": 727215606.297404,
+    "score": 727215554
+  },
+  {
+    "round": 2,
+    "case": "testcase3",
+    "version": "mbff-banking",
+    "seconds": 7.996329372,
+    "sha256": "59f171d0df5e320281e01d6c998899fa447d57831d0e9f9abd9ac7ee003294c1",
+    "official": 727552368.641421,
+    "score": 727552314
+  },
+  {
+    "round": 2,
+    "case": "hiddencase01",
+    "version": "mbff-banking",
+    "seconds": 1.920370202,
+    "sha256": "6492eaa263a0e6d34a8f7731a75221d2daf0d3ab909beda50d1824f83d7152cc",
+    "official": 32163077.0481934,
+    "score": 32163127
+  },
+  {
+    "round": 2,
+    "case": "hiddencase01",
+    "version": "new-construction",
+    "seconds": 6.816724215,
+    "sha256": "e4b6a6fe851a605c63128c772d3a948abcebabe1c08a121d84642aaa776a32bf",
+    "official": 31996669.4131877,
+    "score": 31996602
+  },
+  {
+    "round": 2,
+    "case": "hiddencase02",
+    "version": "new-construction",
+    "seconds": 14.541148415,
+    "sha256": "a65fd9abfec20a13e59ab2699f72c82404e849507c11b3da40d36b634e315ae4",
+    "official": 10279156.9532791,
+    "score": 10279154
+  },
+  {
+    "round": 2,
+    "case": "hiddencase02",
+    "version": "mbff-banking",
+    "seconds": 12.044279423,
+    "sha256": "597e8a42e505238d3b59577be184c477bb672a6e50a28830906d57c27f11c78e",
+    "official": 11887015.9153776,
+    "score": 11887014
+  },
+  {
+    "round": 2,
+    "case": "hiddencase03",
+    "version": "mbff-banking",
+    "seconds": 4.38360139,
+    "sha256": "0cd263af135b1085dbe34a6e81ff76ba7161e1192aa3e7edb08605a5093fb2bd",
+    "official": 56048237.3061005,
+    "score": 56048239
+  },
+  {
+    "round": 2,
+    "case": "hiddencase03",
+    "version": "new-construction",
+    "seconds": 10.548119234,
+    "sha256": "2d190d9e69df931445241bee7fc52b74c29c7a0de88b2a91ffbef876915e51a0",
+    "official": 55907251.0851625,
+    "score": 55907250
+  },
+  {
+    "round": 2,
+    "case": "hiddencase04",
+    "version": "new-construction",
+    "seconds": 14.09978522,
+    "sha256": "d1701b953d31a7647a87707b865259a6c4650720e0fb1c8385bb5a5a33a3820e",
+    "official": 727281794.71841,
+    "score": 727281754
+  },
+  {
+    "round": 2,
+    "case": "hiddencase04",
+    "version": "mbff-banking",
+    "seconds": 8.005927125,
+    "sha256": "e6fe27707669486ef5a30cc8a575cce5b34a60ee1dbeb678d448d533223e9ec0",
+    "official": 727626569.11719,
+    "score": 727626524
+  },
+  {
+    "round": 3,
+    "case": "testcase1_0812",
+    "version": "mbff-banking",
+    "seconds": 2.803007577,
+    "sha256": "ddbdb98d77386e760d27936dbeeb2ebca0a723b56e823b52402bb1cab3d904d2",
+    "official": 739368354.331631,
+    "score": 739368290
+  },
+  {
+    "round": 3,
+    "case": "testcase1_0812",
+    "version": "new-construction",
+    "seconds": 6.986169051,
+    "sha256": "746ae5d6d8ee7dc09898e6cab54d17b12242686460676138f15025daa7aba200",
+    "official": 738932515.088628,
+    "score": 738932534
+  },
+  {
+    "round": 3,
+    "case": "testcase2_0812",
+    "version": "new-construction",
+    "seconds": 11.794983222,
+    "sha256": "e27c4d7abbebf1a833685fc32c65f729a0afba4854e4f8d0b8e085130e3396ed",
+    "official": 739947.644509971,
+    "score": 739947
+  },
+  {
+    "round": 3,
+    "case": "testcase2_0812",
+    "version": "mbff-banking",
+    "seconds": 10.96502338,
+    "sha256": "ea99fbe72204c36973cd5778398452b37ece807266ddcb88d73b1958b9fcf0b8",
+    "official": 801657.328111917,
+    "score": 801657
+  },
+  {
+    "round": 3,
+    "case": "testcase3",
+    "version": "mbff-banking",
+    "seconds": 7.886761605,
+    "sha256": "59f171d0df5e320281e01d6c998899fa447d57831d0e9f9abd9ac7ee003294c1",
+    "official": 727552368.641421,
+    "score": 727552314
+  },
+  {
+    "round": 3,
+    "case": "testcase3",
+    "version": "new-construction",
+    "seconds": 14.114739348,
+    "sha256": "b59b12de46b50209e211902652fa03a490762098bb35ef28c7c73ad6baa5a126",
+    "official": 727215606.297404,
+    "score": 727215554
+  },
+  {
+    "round": 3,
+    "case": "hiddencase01",
+    "version": "new-construction",
+    "seconds": 6.284236649,
+    "sha256": "e4b6a6fe851a605c63128c772d3a948abcebabe1c08a121d84642aaa776a32bf",
+    "official": 31996669.4131877,
+    "score": 31996602
+  },
+  {
+    "round": 3,
+    "case": "hiddencase01",
+    "version": "mbff-banking",
+    "seconds": 1.55628496,
+    "sha256": "6492eaa263a0e6d34a8f7731a75221d2daf0d3ab909beda50d1824f83d7152cc",
+    "official": 32163077.0481934,
+    "score": 32163127
+  },
+  {
+    "round": 3,
+    "case": "hiddencase02",
+    "version": "mbff-banking",
+    "seconds": 11.458279536,
+    "sha256": "597e8a42e505238d3b59577be184c477bb672a6e50a28830906d57c27f11c78e",
+    "official": 11887015.9153776,
+    "score": 11887014
+  },
+  {
+    "round": 3,
+    "case": "hiddencase02",
+    "version": "new-construction",
+    "seconds": 13.406697924,
+    "sha256": "a65fd9abfec20a13e59ab2699f72c82404e849507c11b3da40d36b634e315ae4",
+    "official": 10279156.9532791,
+    "score": 10279154
+  },
+  {
+    "round": 3,
+    "case": "hiddencase03",
+    "version": "new-construction",
+    "seconds": 10.242920008,
+    "sha256": "2d190d9e69df931445241bee7fc52b74c29c7a0de88b2a91ffbef876915e51a0",
+    "official": 55907251.0851625,
+    "score": 55907250
+  },
+  {
+    "round": 3,
+    "case": "hiddencase03",
+    "version": "mbff-banking",
+    "seconds": 4.149828376,
+    "sha256": "0cd263af135b1085dbe34a6e81ff76ba7161e1192aa3e7edb08605a5093fb2bd",
+    "official": 56048237.3061005,
+    "score": 56048239
+  },
+  {
+    "round": 3,
+    "case": "hiddencase04",
+    "version": "mbff-banking",
+    "seconds": 8.050777364,
+    "sha256": "e6fe27707669486ef5a30cc8a575cce5b34a60ee1dbeb678d448d533223e9ec0",
+    "official": 727626569.11719,
+    "score": 727626524
+  },
+  {
+    "round": 3,
+    "case": "hiddencase04",
+    "version": "new-construction",
+    "seconds": 14.342068877,
+    "sha256": "d1701b953d31a7647a87707b865259a6c4650720e0fb1c8385bb5a5a33a3820e",
+    "official": 727281794.71841,
+    "score": 727281754
+  }
+]
